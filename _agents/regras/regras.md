@@ -28,7 +28,7 @@ Script, pasta e arquivo temporário vão em `_agents/sandbox/`, que não vai par
 Resumo do que vale para todos os projetos. Quem define e altera é a Infra, no repo `tiagoassun/__Confg-Projetos`. Daqui ele é só leitura.
 
 - **Permissão:** trabalhe em branch própria e leve para `dev` por PR, com liberdade. Para `hml` e `main`, peça antes o ok do Tiago, porque são homologação e produção.
-- **Testes:** quando houver código, rode a suíte inteira a cada mudança. Se algo falhar, diga o que falhou.
+- **Testes:** quando houver código, rode os testes do que mudou durante o trabalho e, antes do PR, a suíte inteira uma vez. Rode de novo só se algo mudar depois. Se algo falhar, diga o que falhou.
 - **Pronto:** é o código em HML, no ar em uma URL que a Infra define, testado e aprovado pelo Tiago. Antes disso, diga em que ponto está.
 - **Escopo:** faça o que foi pedido. Se notar outra coisa que valha a pena, liste no fim e não mexa.
 - **Segredo:** não vai para o git. O valor real fica no servidor.
