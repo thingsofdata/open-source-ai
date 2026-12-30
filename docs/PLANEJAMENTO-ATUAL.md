@@ -10,4 +10,4 @@ Herdado do antigo `NEXT-AGENT` em 2026-11-17 (repo `open_source_ai`). Revisar e 
 2. Nó MAIN com um chat: histórico nele, geração no slot, fila se o slot estiver ocupado.
 3. Interface mínima que só conhece o MAIN.
 
-Branch de implementação **ainda não foi designada**. Sem nome no brief, pedir ao humano. Não inventar `feature/...`.
+Cada implementação nasce em uma branch própria e vai para `dev` por PR.
