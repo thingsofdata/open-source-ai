@@ -1,0 +1,5 @@
+# 2026-12-29 - O caminho de uma mudança até a main
+
+- `[decisao]` O Tiago mudou, em 2026-12-29, por voz, o caminho até a `main`, para todos os repos do `bigtech`. Cada implementação nova tem a própria branch e vai para `dev` com testes que mostram que nada quebra no merge. A `hml` não espera mais o ok dele e só recebe depois de uma bateria de testes "a mais completa possível"; lá, o produto fica do jeito que vai para produção, para ele testar. A `main` só recebe depois do aceite dele, e esse aceite já aprova o PR de `hml` para `main`. Servidor, URL e dados de HML e de produção continuam pedindo o ok antes.
+- `[docs]` As linhas "Permissão", "Revisão" e "Pronto" do `_agents/regras/regras.md` passaram a dizer isso. Este repo ainda não tem código, então não há o que testar: a ida para a `hml` depende só da revisão, e a bateria entra com o código.
+- `[pendencia]` Montar o teste de dev e a bateria de hml junto com o primeiro código, pelo padrão de `wiki/engenharia_de_software/testes.md` do `__Config-BigTech`.
